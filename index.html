@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SLNS Electricals & Electronics - Professional Solutions</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Animated Background -->
+    <div class="bg-animated"></div>
+
+    <!-- Navigation -->
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                <span class="logo-icon"><img src="logo.png" alt="SLNS Logo" class="logo"></span>
+                <span class="logo-text"></span>
+            </div>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#services" class="nav-link">Services</a></li>
+                <li><a href="#products" class="nav-link">Products</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">
+                <span class="title-line">Powering Your Future</span>
+                <span class="title-line">With Innovation</span>
+            </h1>
+            <p class="hero-subtitle">Professional Electrical & Electronics Solutions for Homes and Industries</p>
+            <div class="hero-buttons">
+                <button class="btn btn-primary" onclick="scrollToSection('contact')">Get Started</button>
+                <button class="btn btn-secondary" onclick="scrollToSection('services')">Our Services</button>
+            </div>
+        </div>
+        <div class="hero-stats">
+            <div class="stat-card">
+                <h3 class="stat-number" data-target="500">0</h3>
+                <p class="stat-label">Projects Completed</p>
+            </div>
+            <div class="stat-card">
+                <h3 class="stat-number" data-target="15">0</h3>
+                <p class="stat-label">Years Experience</p>
+            </div>
+            <div class="stat-card">
+                <h3 class="stat-number" data-target="1000">0</h3>
+                <p class="stat-label">Happy Clients</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <h2 class="section-title">Our Services</h2>
+            <p class="section-subtitle">Comprehensive electrical and electronics solutions for every need</p>
+            
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">🏠</div>
+                    <h3>Residential Wiring</h3>
+                    <p>Complete home electrical installations, repairs, and upgrades with safety compliance.</p>
+                    <ul class="service-features">
+                        <li>New installations</li>
+                        <li>Rewiring services</li>
+                        <li>Panel upgrades</li>
+                    </ul>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">🏭</div>
+                    <h3>Industrial Solutions</h3>
+                    <p>Heavy-duty electrical systems for factories, warehouses, and commercial spaces.</p>
+                    <ul class="service-features">
+                        <li>Motor installations</li>
+                        <li>Control panels</li>
+                        <li>Power distribution</li>
+                    </ul>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">💡</div>
+                    <h3>Smart Lighting</h3>
+                    <p>Modern LED and smart lighting solutions for energy efficiency and ambiance.</p>
+                    <ul class="service-features">
+                        <li>LED installations</li>
+                        <li>Automation systems</li>
+                        <li>Design consultation</li>
+                    </ul>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">🔧</div>
+                    <h3>Maintenance & Repair</h3>
+                    <p>24/7 emergency services and preventive maintenance for all electrical systems.</p>
+                    <ul class="service-features">
+                        <li>Emergency response</li>
+                        <li>Troubleshooting</li>
+                        <li>Regular inspections</li>
+                    </ul>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">🔌</div>
+                    <h3>Electronics Repair</h3>
+                    <p>Expert repair services for consumer and industrial electronic equipment.</p>
+                    <ul class="service-features">
+                        <li>Circuit board repair</li>
+                        <li>Component replacement</li>
+                        <li>Device diagnostics</li>
+                    </ul>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">⚙️</div>
+                    <h3>Automation Systems</h3>
+                    <p>Smart home and industrial automation for enhanced control and efficiency.</p>
+                    <ul class="service-features">
+                        <li>IoT integration</li>
+                        <li>Smart controls</li>
+                        <li>System programming</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="products">
+        <div class="container">
+            <h2 class="section-title">Our Products</h2>
+            <p class="section-subtitle">Premium quality electrical and electronic products</p>
+            
+            <div class="products-grid">
+                <div class="product-card">
+                    <div class="product-image">
+                        <div class="product-badge">Popular</div>
+                        <span class="product-icon">💡</span>
+                    </div>
+                    <h3>LED Lighting</h3>
+                    <p>Energy-efficient LED bulbs, strips, and fixtures</p>
+                    <button class="btn-small">View Details</button>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <span class="product-icon">🔌</span>
+                    </div>
+                    <h3>Switches & Sockets</h3>
+                    <p>Premium quality modular switches and outlets</p>
+                    <button class="btn-small">View Details</button>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <div class="product-badge">New</div>
+                        <span class="product-icon">📱</span>
+                    </div>
+                    <h3>Smart Devices</h3>
+                    <p>Home automation and IoT-enabled products</p>
+                    <button class="btn-small">View Details</button>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <span class="product-icon">🔋</span>
+                    </div>
+                    <h3>Power Backup</h3>
+                    <p>UPS systems and battery backup solutions</p>
+                    <button class="btn-small">View Details</button>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <span class="product-icon"><logo class="png"></logo></span>
+                    </div>
+                    <h3>Cables & Wires</h3>
+                    <p>High-quality electrical cables and wiring</p>
+                    <button class="btn-small">View Details</button>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <span class="product-icon">🎛️</span>
+                    </div>
+                    <h3>Control Panels</h3>
+                    <p>Distribution boards and control systems</p>
+                    <button class="btn-small">View Details</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2 class="section-title">About SLNS Electricals</h2>
+                    <p>With over 15 years of experience in the electrical and electronics industry, SLNS Electricals & Electronics has established itself as a trusted name in providing comprehensive electrical solutions.</p>
+                    <p>Our team of certified electricians and technicians are committed to delivering excellence in every project, from small residential repairs to large-scale industrial installations.</p>
+                    
+                    <div class="features-list">
+                        <div class="feature-item">
+                            <span class="feature-icon">✓</span>
+                            <span>Licensed & Insured Professionals</span>
+                        </div>
+                        <div class="feature-item">
+                            <span class="feature-icon">✓</span>
+                            <span>24/7 Emergency Services</span>
+                        </div>
+                        <div class="feature-item">
+                            <span class="feature-icon">✓</span>
+                            <span>Quality Guaranteed Work</span>
+                        </div>
+                        <div class="feature-item">
+                            <span class="feature-icon">✓</span>
+                            <span>Competitive Pricing</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <div class="image-placeholder">
+                        <span class="placeholder-icon"><img src="logo.png" alt="SLNS Logo" class="logo"></span>
+                        <p>SLNS Electricals</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <p class="section-subtitle">Ready to start your project? Contact us today!</p>
+            
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <div class="info-card">
+                        <div class="info-icon">📍</div>
+                        <h3>Visit Us</h3>
+                        <p>#16-1-553/7/1, 1st floor Saidabad Colony,Adjcent to Quality Residency, Hydrabad - 500 059</p>
+                    </div>
+                    <div class="info-card">
+                        <div class="info-icon">📞</div>
+                        <h3>Call Us</h3>
+                        <p>+91 70130-92045</p>
+                    </div>
+                    <div class="info-card">
+                        <div class="info-icon">✉️</div>
+                        <h3>Email Us</h3>
+                        <p>slnselectricalsworks@gmail.com</p>
+                        <iframe src="https://docs.google.com/forms/d/e/1FAIpQLScA5lmXIKZl5dP-38jX8pOecU6x5Q2ZdfbgXQFh0nkuGfZ7cg/viewform?embedded=true" width="640" height="954" frameborder="0" marginheight="0" marginwidth="0">Loading…</iframe>
+                    </div>
+                </div>
+
+                
+                        <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>SLNS Electricals</h3>
+                    <p>Your trusted partner for all electrical and electronics needs.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#products">Products</a></li>
+                        <li><a href="#about">About</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="#services">Residential Wiring</a></li>
+                        <li><a href="#services">Industrial Solutions</a></li>
+                        <li><a href="#services">Maintenance</a></li>
+                        <li><a href="#services">Automation</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <p>📞 +91 70130-92045</p>
+                    <p>✉️ slnselectricalsworks@gmail.com</p>
+                    <p>📍 #16-1-553/7/1, 1st floor Saidabad Colony,Adjcent to Quality Residency, Hydrabad - 500 059</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 SLNS Electricals & Electronics. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
